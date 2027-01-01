@@ -1,0 +1,164 @@
+Signature-Version: 1.0
+Created-By: Android Gradle 8.13.2
+SHA-256-Digest-Manifest: bKI5Mw30lyJ/JTpQ2as43CmkurirstAremzPfv8X9tE=
+X-Android-APK-Signed: 2
+
+Name: AndroidManifest.xml
+SHA-256-Digest: phQa67I6Bd+6w8HR7DDk7lZvVHn3O3objM50Rkyfmoo=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: dDV59wLsIF0P8R9Ra7jqjC1LZrYhZr/3a0ID9VElUI0=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: bGPYrKSsmb5tpmtltqs82gWayRJtXwCM3VXJFk8mnb8=
+
+Name: assets/config.json
+SHA-256-Digest: QO5VIsUjDj3XaLWIGq2MXRRCWI07MVg6AkAxd9bnq54=
+
+Name: assets/data/audiodata.bin
+SHA-256-Digest: /iFc8bL19PUWm2Gq+m401HJPw3Eb8sHmJc8M8vwix14=
+
+Name: assets/data/enginedata.bin
+SHA-256-Digest: K4n/nkyYDB/VCP4xygIFdFz62788KfUOzXgDmXt/JM0=
+
+Name: assets/data/gamedata.bin
+SHA-256-Digest: AKrE+y0Gy73ei/ByqF3WOKPL91CcAuYI1r2WJC0cb7E=
+
+Name: assets/data/metadata.json
+SHA-256-Digest: WwVWGj5P3d2eJCbH1uFJCFTjmXgL0wWx80rMq9sZyaA=
+
+Name: assets/data/scripts.bin
+SHA-256-Digest: mSwf1tzo6rSkrBd5fbZ3joHdQvql5W/q5trVNnlDy4Y=
+
+Name: classes.dex
+SHA-256-Digest: bKAoTzQYNElTU/wSQP7ktVcTUsqMk3XBB+fcvBy/86w=
+
+Name: lib/arm64-v8a/libSDL2.so
+SHA-256-Digest: 6mmRITL7f9BZzRTYW8yyFyZN5rlc1McYeZ6TItNmC/I=
+
+Name: lib/arm64-v8a/libmain.so
+SHA-256-Digest: nXv/tg80uMK+dd/m8aVJuQI3nMdyf9Exp+r9jb8WIxs=
+
+Name: lib/arm64-v8a/libminizip.so
+SHA-256-Digest: CNabC8G6wVO6+RpTJpucg74dCnwAK8r6mBP5EAwcLKI=
+
+Name: lib/arm64-v8a/liboggvorbis.so
+SHA-256-Digest: np3Jpxlrr8FPNUFluajrJyi5fPBx8ggPCg5oR7AA+bQ=
+
+Name: lib/arm64-v8a/librmxbase.so
+SHA-256-Digest: 86g/7VgE1jPcJccBw/KC4ahZrpkTCgM/Ed9IIGA+qTI=
+
+Name: lib/arm64-v8a/librmxmedia.so
+SHA-256-Digest: LWYMq7DxBQTmkRTS70MbBcJeX0MRURBc+GCtmhIIf9Q=
+
+Name: lib/armeabi-v7a/libSDL2.so
+SHA-256-Digest: 3a9ADmm2lZPf1FHNE0EUIeIaYaQTKwQwZIUXMVezwD8=
+
+Name: lib/armeabi-v7a/libmain.so
+SHA-256-Digest: l1wynJVxpNZE7oc5ov++D91uDfPD0TK6epSK9cgnED0=
+
+Name: lib/armeabi-v7a/libminizip.so
+SHA-256-Digest: ohveZeoKX8wicDhoXK/RYDvYG+Ji3IlVLegJnkrP6YI=
+
+Name: lib/armeabi-v7a/liboggvorbis.so
+SHA-256-Digest: YgdEDcvUfytr1mxVshdVs/ubRQdlmL8GjJt6hH7hdBE=
+
+Name: lib/armeabi-v7a/librmxbase.so
+SHA-256-Digest: takH+dR7c4O2YgGkTlq6TJJsw7jTK1IOHAiGGAxmylc=
+
+Name: lib/armeabi-v7a/librmxmedia.so
+SHA-256-Digest: jMa2u4gcd987Ydmu02OIvMphxnu8+Bw6EOBU7rkLPgQ=
+
+Name: lib/x86/libSDL2.so
+SHA-256-Digest: hHK3MN+N0+iJ0yW/aXXTf12DZfnPwTXyJIipGZWZyWc=
+
+Name: lib/x86/libmain.so
+SHA-256-Digest: qII9eBZa/7Ow98YLdVsk+5KxTr5m86A6+tlQiqN4fE4=
+
+Name: lib/x86/libminizip.so
+SHA-256-Digest: zsIfdLnlAhTuVQIrpCtXGhRpw8QqNrt5DvgLVCTM6Ms=
+
+Name: lib/x86/liboggvorbis.so
+SHA-256-Digest: rf0zLVAgM7zb71hybVap91LldEcWQdmRyTiUec6PbCc=
+
+Name: lib/x86/librmxbase.so
+SHA-256-Digest: kNIExlJWLCbDWQXgdCgBt6VnY4lAscQxRzvqgrBB+3Q=
+
+Name: lib/x86/librmxmedia.so
+SHA-256-Digest: +rzE5d9prqI5LGixNsFlMa4rBjS4nbwOziNq43toQYw=
+
+Name: lib/x86_64/libSDL2.so
+SHA-256-Digest: 6LUhwPKAndQ//eZChroJqeR6sIPxNtJ5tz+eMBthiuU=
+
+Name: lib/x86_64/libmain.so
+SHA-256-Digest: /7sFgiq0+XcC4B0KghEz8+ITVq2CeaBgUTtIXZmz7k8=
+
+Name: lib/x86_64/libminizip.so
+SHA-256-Digest: Op95mgNn0LZnsqJbga9V/Ns/ZgAV82Ga0dkaNLQ+b40=
+
+Name: lib/x86_64/liboggvorbis.so
+SHA-256-Digest: znmXdAGgm2swpSSR1ZGjzneDfYT1ldWkeu8B0GGmrIM=
+
+Name: lib/x86_64/librmxbase.so
+SHA-256-Digest: BjiPRN/HIpraXENYLTAVProttoi8eYZMixYwLPX09XY=
+
+Name: lib/x86_64/librmxmedia.so
+SHA-256-Digest: scZe6FcVxqtXtNoy8ymtTxLnmYXT6Hqgog0bIgdLCrI=
+
+Name: res/0K.xml
+SHA-256-Digest: 5imsOZ/0UAp1Tm9Eq/fpNpyP+4uiPTKSEXelz+u9Vgk=
+
+Name: res/0w.xml
+SHA-256-Digest: F4+tZI/d+NhoQLnsJqLn+5moYlSMhWibuDV3DcwAVcQ=
+
+Name: res/8c.png
+SHA-256-Digest: dczIF+EEaPV737L+Od+pJbwv2wqwQa0y29ETHKEPM2Y=
+
+Name: res/9w.png
+SHA-256-Digest: /sY8OF0NQKFz57FNgN81rS6PZYjZztdyuDYefqM9Ch8=
+
+Name: res/BW.xml
+SHA-256-Digest: ocWdBpkKTxV/lpNz+LQShene7ZqZhvbQn5Rh4y47Al8=
+
+Name: res/Em.png
+SHA-256-Digest: V0zH5qgWWeE1CwCvoLnmZ0YEv8doopmN9J92KIHcquE=
+
+Name: res/FS.png
+SHA-256-Digest: tehGm0cuVimFtD9V7UQs9TKB2CX4rMJZBGD9OxQ9rmI=
+
+Name: res/Gc.png
+SHA-256-Digest: 8SvvkMfFbYf/v24ACDYQ8ykrE23ismJrVhFU3bWaYQc=
+
+Name: res/Lf.png
+SHA-256-Digest: baDs22MNVTSWnKp74dIaNNbPrP6gHCJVnFHf/dU9wxQ=
+
+Name: res/QZ.png
+SHA-256-Digest: yF5Od1vn0zomjFBEq2naREre2ixEieTDWVYrHYsh1AQ=
+
+Name: res/RJ.png
+SHA-256-Digest: +Dr0rxIb9vAzaI7EerCtpk2hKHNJ8YaWfiHhACdn3ak=
+
+Name: res/as.png
+SHA-256-Digest: 1XP5GvjEouR3ORkSI+doI2+Lmo77LorToZ3thnVPr6Q=
+
+Name: res/fO.png
+SHA-256-Digest: rN0R7ChRbdHsFZCDqmr8k0WkjVg/iZjCoD4Xjpw+eWQ=
+
+Name: res/o-.png
+SHA-256-Digest: C/geomzft4DK9GXW+OwVXSSz+4ERcFj6aLRsrjexAqs=
+
+Name: res/wb.png
+SHA-256-Digest: M5UyrJY3Jj9BRHwmqquBJP8ANR9ZmMiQeX8NwAdAOko=
+
+Name: res/yn.png
+SHA-256-Digest: i8m6/Dus0gWbJxtBjnY6igDfGuyO4ebvaXMSCiOdAB4=
+
+Name: res/zR.png
+SHA-256-Digest: d/vHkXhPmlPnRvSgUdRFlVKXie1I8NBY+w5y8pSOnjo=
+
+Name: res/zr.png
+SHA-256-Digest: avjjqC/E5WvuXx8085ynYj0xKbx8+QIy43A8ZzTrdts=
+
+Name: resources.arsc
+SHA-256-Digest: Xn5NmR0fqR08Ciy3QJQNgmA+MP9TMGLvCs/z3NGBZ0I=
+
